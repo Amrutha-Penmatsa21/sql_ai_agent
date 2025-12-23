@@ -1,0 +1,131 @@
+/* Overall app layout */
+.app {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Inner container to control max width */
+.app > div {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* Top header */
+.app-header {
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.app-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Cards (sections) */
+.card {
+  background: #ffffff;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  margin-bottom: 16px;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+/* Buttons */
+button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+/* Inputs and textarea */
+input[type="file"] {
+  font-size: 13px;
+}
+
+textarea {
+  font-size: 13px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* Messages */
+p[style*="color: red"] {
+  font-size: 13px;
+}
+
+p[style*="color: green"] {
+  font-size: 13px;
+}
+
+/* Table styling */
+.table-wrapper {
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f9fafb;
+  text-align: left;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Code / SQL block */
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
